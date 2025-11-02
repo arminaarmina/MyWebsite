@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Just Art</title>
+    <!-- Font Links -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&family=Poppins:wght@800&display=swap" rel="stylesheet">
+    <style>
+        /* General Styling */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #2A2A2A;
+            color: #F5F5F5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 80px; /* Adjust for fixed navigation bar */
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #2A2A2A;
+            color: #F5F5F5;
+            padding: 20px;
+            width: 100%;
+            top: 0;
+            position: fixed;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        nav a {
+            color: #F5F5F5;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #FF6F61;
+        }
+
+        /* Heading Styling */
+        h1 {
+            color: #FF6F61;
+            text-align: center;
+            margin: 20px 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Paragraph Styling */
+        p {
+            margin: 20px 0;
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* Footer Styling */
+        footer {
+            background-color: #2A2A2A;
+            color: #F5F5F5;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div><a href="index.html">Just Art</a></div>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <h1>Welcome to the New Gallery</h1>
+        <p>Congratulations! You have successfully logged in.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2024 My Art Website | Contact: armina.burkic@outlook.de
+    </footer>
+</body>
+</html>
